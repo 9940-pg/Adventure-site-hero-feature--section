@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adventure Paradise</title>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+  @keyframes fadeInUp {
+    0% {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .fade-in {
+    animation: fadeInUp 1s ease forwards;
+  }
+
+  .fade-in-delay-1 { animation-delay: 0.2s; }
+  .fade-in-delay-2 { animation-delay: 0.4s; }
+  .fade-in-delay-3 { animation-delay: 0.6s; }
+  .fade-in-delay-4 { animation-delay: 0.8s; }
+  .fade-in-delay-5 { animation-delay: 1s; }
+  .fade-in-delay-6 { animation-delay: 1.2s; }
+</style>
+
+</head>
+
+<body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100">
+
+<!-- Header -->
+<header class="fixed top-0 left-0 w-full z-50 bg-white shadow-md">
+  <div class="container mx-auto flex justify-between items-center px-4 py-4">
+    <!-- Logo -->
+    <div class="text-2xl font-bold text-purple-600">Adventure</div>
+
+    <!-- Desktop Nav -->
+    <nav class="hidden md:flex space-x-6 items-center">
+      <a href="#hero" class="hover:text-purple-500 transition duration-300">Home</a>
+      <a href="#services" class="hover:text-purple-500 transition duration-300">Services</a>
+      <a href="#about" class="hover:text-purple-500 transition duration-300">About</a>
+      <a href="#contact" class="hover:text-purple-500 transition duration-300">Contact</a>
+    <!-- Desktop Sign In Button -->
+<button
+    class="ml-4 px-4 py-2 border-2 border-purple-600 text-purple-600 rounded-lg bg-transparent flex items-center gap-2 hover:bg-purple-600 hover:text-white transition duration-300">
+    Sign In
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+    </svg>
+</button>
+    </nav>
+
+    <!-- Mobile Hamburger -->
+    <div class="md:hidden flex items-center">
+      <button id="mobileMenuBtn" class="focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-gray-800" fill="none"
+          viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden bg-white shadow-md">
+    <nav class="flex flex-col px-4 py-4 space-y-3">
+      <a href="#hero" class="hover:text-purple-500 transition duration-300">Home</a>
+      <a href="#services" class="hover:text-purple-500 transition duration-300">Services</a>
+      <a href="#about" class="hover:text-purple-500 transition duration-300">About</a>
+      <a href="#contact" class="hover:text-purple-500 transition duration-300">Contact</a>
+     <!-- Mobile Sign In Button -->
+<button
+    class="mt-2 px-4 py-2 border-2 border-purple-600 text-purple-600 rounded-lg bg-transparent flex items-center gap-2 hover:bg-purple-600 hover:text-white transition duration-300">
+    Sign In
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+    </svg>
+</button>
+
+    </nav>
+  </div>
+</header>
+
+<!-- JS for Mobile Menu Toggle -->
+<script>
+const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+const mobileMenu = document.getElementById('mobileMenu');
+
+mobileMenuBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+});
+</script>
+
+
+
+
+
+<!-- Hero section -->
+<div class="relative pt-16 h-screen fade-in">
+    <!-- Heading + Play Button Overlay -->
+    <div class="absolute z-10 top-1/4 left-1/2 transform -translate-x-1/2 text-center flex flex-col items-center gap-4">
+        <!-- Heading -->
+        <div>
+            <h1 class="text-5xl md:text-7xl font-bold text-black opacity-90">YOUR</h1>
+            <h1 class="text-5xl md:text-7xl font-bold text-black opacity-90">PARADISE</h1>
+        </div>
+
+        <!-- Play Button -->
+        <button
+            class="bg-white bg-opacity-70 rounded-full w-16 h-16 flex items-center justify-center hover:bg-opacity-90 transition-all">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-black" viewBox="0 0 24 24"
+                fill="currentColor">
+                <path fillRule="evenodd"
+                    d="M4.5 5.653c0-1.427 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 19.991c-1.25.687-2.779-.216-2.779-1.643V5.653z"
+                    clipRule="evenodd" />
+            </svg>
+        </button>
+    </div>
+
+    <!-- Hero Image -->
+    <div class="relative w-full h-full">
+        <img src="https://images.pexels.com/photos/3225517/pexels-photo-3225517.jpeg" alt="Paradise Scene"
+            class="w-full h-full object-cover" />
+    </div>
+</div>
+
+
+
+
+
+    <!-- Services Section -->
+    <section id="services" class="container mx-auto px-4 py-20 fade-in">
+        <h1 class="text-3xl md:text-4xl font-bold text-center mb-12">The Adventure Starts Now</h1>
+
+        <!-- Service Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Service Card -->
+            <div class="relative group overflow-hidden rounded-lg shadow-lg fade-in">
+                <img src="https://images.pexels.com/photos/1837592/pexels-photo-1837592.jpeg"
+                    alt="Premier Golf Course"
+                    class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105">
+                <div class="absolute bottom-0 left-0 right-0 p-4 bg-black bg-opacity-50 text-white">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm">Adventure</span>
+                    </div>
+                    <h3 class="text-lg font-semibold mt-2">Premier Golf Course</h3>
+                    <p class="text-sm">Test your skills at our full 18-hole immaculate course overlooking the ocean.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Service Card -->
+            <div class="relative group overflow-hidden rounded-lg shadow-lg fade-in">
+                <img src="https://images.pexels.com/photos/3326362/pexels-photo-3326362.jpeg" alt="Wellness Spa"
+                    class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105">
+                <div class="absolute bottom-0 left-0 right-0 p-4 bg-black bg-opacity-50 text-white">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm">Relaxation</span>
+                    </div>
+                    <h3 class="text-lg font-semibold mt-2">Wellness Spa</h3>
+                    <p class="text-sm">Experience massages, hair salon, and nail studio for a relaxing vacation.</p>
+                </div>
+            </div>
+
+            <!-- Service Card -->
+            <div class="relative group overflow-hidden rounded-lg shadow-lg fade-in">
+                <img src="https://images.pexels.com/photos/1906658/pexels-photo-1906658.jpeg" alt="Scuba Diving"
+                    class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105">
+                <div class="absolute bottom-0 left-0 right-0 p-4 bg-black bg-opacity-50 text-white">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm">Adventure</span>
+                    </div>
+                    <h3 class="text-lg font-semibold mt-2">Scuba Diving & Snorkeling</h3>
+                    <p class="text-sm">Explore crystal-clear waters with our scuba excursions.</p>
+                </div>
+            </div>
+
+            <!-- Additional Service Cards (reuse your images/content) -->
+            <!-- Service 4 -->
+            <div class="relative group overflow-hidden rounded-lg shadow-lg fade-in">
+                <img src="https://images.pexels.com/photos/9291536/pexels-photo-9291536.jpeg" alt="Bee on Flower"
+                    class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105">
+                <div class="absolute bottom-0 left-0 right-0 p-4 bg-black bg-opacity-50 text-white">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm">Nature</span>
+                    </div>
+                    <h3 class="text-lg font-semibold mt-2">Bee on Flower</h3>
+                </div>
+            </div>
+
+            <!-- Service 5 -->
+            <div class="relative group overflow-hidden rounded-lg shadow-lg fade-in">
+                <img src="https://images.pexels.com/photos/1366919/pexels-photo-1366919.jpeg" alt="River Canyon"
+                    class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105">
+                <div class="absolute bottom-0 left-0 right-0 p-4 bg-black bg-opacity-50 text-white">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm">Adventure</span>
+                    </div>
+                    <h3 class="text-lg font-semibold mt-2">River Canyon Exploration</h3>
+                </div>
+            </div>
+
+            <!-- Service 6 -->
+            <div class="relative group overflow-hidden rounded-lg shadow-lg fade-in">
+                <img src="https://images.pexels.com/photos/34950/pexels-photo.jpg" alt="Concert"
+                    class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105">
+                <div class="absolute bottom-0 left-0 right-0 p-4 bg-black bg-opacity-50 text-white">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm">Music</span>
+                    </div>
+                    <h3 class="text-lg font-semibold mt-2">Be My Guest Concert</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+
+</body>
+
+</html>
